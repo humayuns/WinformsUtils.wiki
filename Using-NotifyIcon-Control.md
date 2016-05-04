@@ -4,6 +4,6 @@ Here is sample code on how to use it.
 
 `NotifyIcon1.ShowBalloonTip(1, "test", "test", ToolTipIcon.None)`
 
-:bulb: Tip: It is import to set an icon for it before using. That can be done using following code.
+:bulb: **Tip: **It is import to set an icon for it before using. That can be done using following code.
 
 NotifyIcon1.Icon = Me.Icon
